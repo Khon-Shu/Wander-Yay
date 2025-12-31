@@ -1,0 +1,330 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+.heading {
+    text-align: center;
+    margin-bottom: 3rem;
+    font-size: 6rem;
+    text-transform: uppercase;
+    color: white;
+    text-shadow: 1px 1px 2px black;
+}
+
+.heading h1{
+    margin-top: 80px; 
+    font-size: 10rem;
+    text-transform: uppercase;
+    color:white;
+    text-shadow: 1px 1px 2px black;
+}
+ 
+
+#bg-video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+header {
+    z-index: 999;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 200px;
+    transition: 0.5s ease;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo img {
+    width: 40px;
+    margin-right: 10px;
+}
+
+.brand {
+    color: white;
+    font-size: 1.5em;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-decoration: none;
+    text-shadow: 1px 1px 2px black;
+}
+
+/* Navigation */
+.navigation {
+    display: flex;
+    justify-content: flex-end;
+    width: 100%;
+}
+
+.navigation-items {
+    display: flex;
+    gap: 12px;
+    font-size: 1.3em;
+    text-shadow: 1px 1px 2px black;
+}
+
+.navigation-items a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    padding: 8px 16px;
+    transition: all 0.3s ease;
+    position: relative;
+    z-index: 1;
+}
+
+.navigation-items a::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 2px solid transparent;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(8px);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: -1;
+}
+
+.navigation-items a:hover::before {
+    opacity: 1;
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.navigation-items a:hover {
+    opacity: 1;
+}
+
+.navigation-items a:active {
+    opacity: 0.7;
+}
+
+/* Active link styling */
+.navigation-items a.active {
+    border-bottom: 1.5px solid white;
+    width: auto; 
+    
+}
+
+.welcome {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translateX(-50%) translateY(-50%);
+    background-color: transparent;
+    color: white;
+    padding: 15px 30px;
+    font-size: 4em;
+    opacity: 1;
+    white-space: nowrap;
+    transition: all 0.3s ease;
+    animation: fadeout 3.7s ease forwards;
+}
+
+@keyframes fadeout {
+    0% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 0;
+        transform: translateX(-50%) translateY(-50%) scale(1.1);
+    }
+}
+
+/* Logout Button */
+.logout {
+    position: fixed;
+    width: 65px;
+    height: 22px;
+    top: 20px;
+    right: 20px;
+    font-size: 0.9em;
+    font-weight: 700;
+    padding: 10px 20px;
+    cursor: pointer;
+    background: red;
+    color: white;
+    text-decoration: none;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    z-index: 1000;
+}
+
+.logout:hover {
+    background-color: #ff6347;
+    transform: scale(1.05);
+}
+
+.logout:active {
+    background-color: #e63946;
+}
+
+/* Book Section */
+.book-section {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 columns */
+    gap: 20px;
+    justify-items: center;
+    padding: 50px 10%;
+    background-color: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(8px);
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    margin-top: 120px;
+}
+
+
+.book-box {
+    width: 100%;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.4);
+    color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    height: 445px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    position: relative;
+}
+
+.book-box img {
+    width: 100%;
+    height: 200px; 
+    border-radius: 8px;
+    object-fit: cover;
+    object-position: center; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    margin-bottom: 15px;
+}
+
+
+.book-box h3 {
+    font-size: 2em;
+    margin-bottom: 15px;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+    align-self: center;
+}
+
+.book-box p {
+    font-size: 1.2em;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    margin-top: 0;
+}
+
+.book-box .book-now {
+    text-transform:uppercase;
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: red;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+    align-self: center;
+}
+
+.book-box .book-now:hover {
+    background-color: #ff6347;
+    transform: scale(1.03);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+}
+
+.book-box:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+}
+.image {
+    width: 100%; 
+    height: 200px; 
+    overflow: hidden; 
+    border-radius: 8px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image img {
+    width: 100%; 
+    height: 100%; 
+    object-fit: cover; 
+    object-position: center; 
+    border-radius: 8px; 
+}
+
+.book-section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.book-box {
+    width: 300px;
+    border: 1px solid #ccc;
+    padding: 20px;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.book-box .image img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.book-box .content {
+    margin-top: 15px;
+}
+
+.book-box h3 {
+    font-size: 18px;
+    color: #333;
+}
+
+.book-box p {
+    font-size: 14px;
+    color: #666;
+}
+
+.cancel-booking {
+    display: inline-block;
+    background-color: #f44336;
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.cancel-booking:hover {
+    background-color: #d32f2f;
+}

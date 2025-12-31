@@ -1,0 +1,347 @@
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Poppins", sans-serif;
+    }
+
+    #bg-video {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        z-index: -1;
+    }
+
+    header {
+        z-index: 999;
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 200px;
+        transition: 0.5s ease;
+    }
+
+    .logo {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .logo img {
+        width: 40px;
+        margin-right: 10px;
+    }
+
+    .brand {
+        color: white;
+        font-size: 1.5em;
+        font-weight: 700;
+        text-transform: uppercase;
+        text-decoration: none;
+        text-shadow: 1px 1px 2px black;
+    }
+
+    /* Navigation */
+    .navigation {
+        display: flex;
+        justify-content: flex-end;
+        width: 100%;
+    }
+
+    .navigation-items {
+        display: flex;
+        gap: 12px;
+        font-size: 1.3em;
+        text-shadow: 1px 1px 2px black;
+    }
+
+    .navigation-items a {
+        text-decoration: none;
+        color: white;
+        font-weight: 500;
+        padding: 8px 16px;
+        transition: all 0.3s ease;
+        position: relative;
+        z-index: 1;
+    }
+
+    .navigation-items a::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        border: 2px solid transparent;
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(8px);
+        opacity: 0;
+        transition: opacity 0.3s ease;
+        z-index: -1;
+    }
+
+    .navigation-items a:hover::before {
+        opacity: 1;
+        background: rgba(255, 255, 255, 0.2);
+    }
+
+    .navigation-items a:hover {
+        opacity: 1;
+    }
+
+    .navigation-items a:active {
+        opacity: 0.7;
+    }
+
+    /* Active link styling */
+    .navigation-items a.active {
+        border-bottom: 1.5px solid white;
+        width: auto; 
+        
+    }
+
+    /* Logout Button */
+    .logout {
+        position: fixed;
+        width: 65px;
+        height: 22px;
+        top: 20px;
+        right: 20px;
+        font-size: 0.9em;
+        font-weight: 700;
+        padding: 10px 20px;
+        cursor: pointer;
+        background: red;
+        color: white;
+        text-decoration: none;
+        border: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 8px;
+        transition: all 0.3s ease;
+        z-index: 1000;
+    }
+
+    .logout:hover {
+        background-color: #ff6347;
+        transform: scale(1.05);
+    }
+
+    .logout:active {
+        background-color: #e63946;
+    }
+
+    /* About Us Section with Blur Box */
+.about-container {
+    display: flex;
+    justify-content: center;
+    padding-top: 110px;
+    width: 100%;
+    position: relative;
+    color: white;
+}
+
+.blur-box {
+    background: rgba(0, 0, 0, 0.6);
+    padding: 40px;
+    width: 60%;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    border-radius: 8px;
+    backdrop-filter: blur(10px);
+}
+
+.blur-box h1 {
+    font-size: 2em;
+    text-align: center;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    align-self: center; 
+}
+
+.blur-box h3 {
+    font-size: 1.8em;
+    text-align: left;
+    margin-bottom: 10px;
+    margin-top: 0;
+    align-self: flex-start; 
+}
+
+.blur-box p {
+    text-align: justify; 
+    margin-top: 5px; 
+    align-self: flex-start; 
+    margin-bottom: 25px;
+}
+
+.blur-box ul {
+    text-align: justify; 
+    margin-top: 10px; 
+    align-self: flex-start; 
+    margin-bottom: 20px;
+}
+
+.blur-box li {
+    text-align: justify; 
+    margin-top: 5px; 
+    align-self: flex-start; 
+    margin-bottom: 0px;
+}
+
+/* Contact Section */
+.contact-info {
+    width: 100%;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.contact-info h3 {
+    font-size: 1.8em;
+    text-align: left;
+    margin-bottom: 15px;
+    margin-top: 0;
+    align-self: flex-start; 
+    
+}
+
+.contact-info p {
+    font-size: 1em;
+    margin-bottom: 30px;
+    text-align: left;
+    color: white;
+}
+
+.contact-details {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-number {
+    display: flex;
+    align-items: center;
+    font-size: 1em;
+    color: white;
+    gap: 5px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    font-size: 1em;
+    gap: 10px;
+    color: white;
+}
+
+.contact-item a {
+    color: white;
+    text-decoration: none;
+    font-size: 1em;
+}
+
+.contact-number img {
+    width: 35px;
+    height: 35px;
+    margin-bottom: 10px;
+}
+
+.contact-item img {
+    width: 35px;
+    height: 35px;
+    margin-bottom: 10px;
+}
+
+.contact-item a:hover {
+    text-decoration: underline;
+}
+
+/* Query Box Section */
+.query-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    position: relative;
+    color: white;
+    margin-top: 10px;
+}
+
+.query-box {
+    background: rgba(0, 0, 0, 0.6);
+    padding: 40px;
+    width: 60%;
+    z-index: 1;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    border-radius: 8px;
+    backdrop-filter: blur(10px);
+}
+
+.query-box h2 {
+    font-size: 2em;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.query-box p {
+    font-size: 1em;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.form-group {
+    margin-bottom: 15px;
+    width: 100%;
+}
+
+.form-group label {
+    display: block;
+    font-size: 1em;
+    margin-bottom: 5px;
+}
+
+.form-group input, .form-group textarea {
+    width: 100%;
+    padding: 10px;
+    font-size: 1em;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.form-group textarea {
+    resize: vertical;
+    width: 350px;
+    margin-bottom: 5px;
+}
+
+.submit-btn {
+    background-color: #ff6347;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    font-size: 1.1em;
+    margin-left: 90px;
+}
+
+.submit-btn:hover {
+    background-color: #ff4500;
+    transform: scale(1.05);
+}
+
+.submit-btn:active {
+    background-color:  #e63946;
+}
